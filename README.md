@@ -1,57 +1,94 @@
-- 👋 Hi, I’m @Nishant-Bhujbal
-- 👀 I’m interested in Coding and Music
-- 🌱 I’m currently learning Flutter Development
-- 💞️ I’m looking to collaborate on App Development
-- 📫 How to reach me nishantnb258@gmail.com
-- Portfolio -: https://nishant-portfolio-azure.vercel.app/
+# Hey there! 👋 I'm Nishant Bhujbal
 
-<!---
-Nishant-Bhujbal/Nishant-Bhujbal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-# <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">  Hey there! I'm Nishant
-### 👨🏻‍💻 &nbsp;About Me
+### SDET | Quality Engineering | AI-Assisted Test Automation
 
-💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks.\
-🎓 &nbsp;I'm currently studying Computer Science and Engineering at the Indian Institute of Information Technology, Kottayam.\
-✍️ &nbsp;I do Problem Solving and like to solve new questions.\
+I'm a Software Development Engineer in Test (SDET) focused on building reliable, scalable test automation solutions and improving software quality through automation.
 
-<img alt="Night Coding" src="./assets/Night-Coding.gif" align="right"/>
+I work primarily with **Playwright, TypeScript, API Automation and CI/CD**, with a growing interest in applying AI agents and MCP-based workflows to modernize software testing.
 
-### 🛠 &nbsp;Tech Stack
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)\
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Express](https://img.shields.io/badge/-Express-05122A?style=flat&logo=express)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
-![Firebase](https://img.shields.io/badge/-Firebase-05122A?style=flat&logo=firebase)&nbsp;
-![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+- 🔭 Currently working as an **SDET at GfK (NIQ)**
+- 🧪 Building scalable E2E and API automation solutions using Playwright and TypeScript.
+- 🤖 Exploring AI-assisted Quality Engineering, MCP integrations and agentic testing workflows.
+- ⚙️ Interested in test architecture, automation frameworks, CI/CD and developer productivity.
+- 🌱 Currently exploring AI-powered testing, Python and test evaluation techniques.
+- 💬 Happy to connect and discuss SDET, Test Automation and AI in Quality Engineering.
 
+---
 
-### ⚙️ &nbsp;GitHub Analytics
+### 🛠️ Tech Stack & Tools
+
+**Test Automation & Quality Engineering**
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![API Testing](https://img.shields.io/badge/API%20Testing-005571?style=flat)
+
+**Programming Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**CI/CD & Developer Tools**
+
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+**AI & Emerging Technologies**
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-6E56CF?style=flat)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=flat)
+
+---
+
+### 🤖 AI in Quality Engineering
+
+I'm particularly interested in how AI can make software testing more intelligent and efficient.
+
+Some areas I've explored:
+
+- **AI-assisted test generation:** Using Jira requirements and repository context to generate E2E scenarios and scaffold Playwright tests.
+- **AI-powered defect reporting:** Building a Jira defect reporting workflow using Atlassian MCP with human approval.
+- **Agentic workflows:** Exploring how AI agents can assist with different stages of the software testing lifecycle.
+- **Failure analysis:** Building tools to analyze and cluster automated test failures.
+
+---
+
+### 🚀 Featured Projects
+
+**[Failure Clustering Tool](https://github.com/Nishant-Bhujbal/failure-clustering)**
+
+A Python-based tool that analyzes Playwright test execution artifacts and groups similar failures to make CI test failure analysis easier.
+
+---
+
+### ⚙️ GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/Nishant-Bhujbal">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishant-Bhujbal&theme=vue-dark&show_icons=true&hide_border=true&layout=compact"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nishant-Bhujbal&theme=vue-dark&show_icons=true&hide_border=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Nishant-Bhujbal&theme=vue-dark&hide_border=true"/>
-</a>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Nishant-Bhujbal&theme=vue-dark&show_icons=true&hide_border=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishant-Bhujbal&theme=vue-dark&show_icons=true&hide_border=true&layout=compact"/>
 </p>
 
-### 🤝🏻 Connect with Me  
-
-<p align>
-<a href="linkedin.com/in/https://www.linkedin.com/in/nishant-bhujbal//"><img src="https://img.shields.io/badge/-Nishant%20Bhujbal-05122A?style=flat&logo=linkedin"/></a>
-<a href="mailto:nishantnb258@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nishant-Bhujbal&theme=vue-dark&hide_border=true"/>
 </p>
 
-### 🔍 Visitor Count
-![Visitor Count](https://profile-counter.glitch.me/{Nishant-Bhujbal}/count.svg)
+---
+
+### 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant%20Bhujbal-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishant-bhujbal/)
+[![Gmail](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nishantnb258@gmail.com)
+
+📧 **Email:** nishantnb258@gmail.com
+
+🌐 **Portfolio:** https://nishant-portfolio-azure.vercel.app/
+
+---
+
+*Building better software through automation, engineering and AI.*
